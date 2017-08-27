@@ -1,5 +1,3 @@
-Welcome to the slim_check wiki!
-
 SlimCheck (`slim_check`) brings property-based testing (à la QuickCheck) to [Lean](https://leanprover.github.io/).
 
 ## Resources
